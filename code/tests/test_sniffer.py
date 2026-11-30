@@ -6,9 +6,17 @@ the device-match predicate that decides which advertiser the sniffer follows.
 
 from __future__ import annotations
 
+import os
+
 import pytest
 
-from sb20proxy.ble.sniffer import address_matches, format_mac, parse_mac
+from sb20proxy.ble.sniffer import (
+    address_matches,
+    check_duration,
+    extcap_candidates,
+    format_mac,
+    parse_mac,
+)
 
 SB20 = "E4:AA:5A:D6:0E:D4"  # the real bike, per findings/nrf-sniffer.md
 
@@ -54,3 +62,35 @@ def test_address_matches_is_case_insensitive_and_type_agnostic():
     # malformed inputs are a clean False, never a raise
     assert not address_matches([0xE4, 0xAA], SB20)
     assert not address_matches(addr_public, "not-a-mac")
+
+
+def test_check_duration_refuses_more_than_the_ceiling():
+    # 2026-11-30: a 5400 s request was silently clamped to the 3600 s default and would have
+    # stopped mid-ride. It must now be refused, naming the flag that fixes it.
+    assert check_duration(5400, 5400) == 5400
+    assert check_duration(12, 3600) == 12
+    with pytest.raises(ValueError, match="--max-duration 5400"):
+        check_duration(5400, 3600)
+    with pytest.raises(ValueError):
+        check_duration(0, 3600)
+
+
+def test_extcap_candidates_explicit_first_then_windows_then_linux_then_makerdiary():
+    home = os.path.join(os.sep, "home", "rider")
+    got = extcap_candidates("/x/extcap", r"C:\Users\r\AppData\Roaming", r"C:\Program Files", home)
+    assert got[0] == "/x/extcap"
+    assert got[1] == os.path.join(r"C:\Users\r\AppData\Roaming", "Wireshark", "extcap")
+    assert os.path.join(home, ".config", "wireshark", "extcap") in got
+    assert "/usr/lib/x86_64-linux-gnu/wireshark/extcap" in got
+    # the durable copy, found without --extcap-dir on the Linux bike PC
+    linux_mdk = os.path.join(
+        home, "repos", "nrf52840-mdk-usb-dongle", "tools", "ble_sniffer", "extcap"
+    )
+    assert linux_mdk in got
+    assert got.index(linux_mdk) > got.index("/usr/lib/wireshark/extcap")
+
+
+def test_extcap_candidates_skips_missing_env():
+    got = extcap_candidates(None, None, None, None)
+    assert got[0] == "/usr/lib/x86_64-linux-gnu/wireshark/extcap"
+    assert all(c for c in got)
