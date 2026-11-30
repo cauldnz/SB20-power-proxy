@@ -1,0 +1,1916 @@
+=== 2026-11-30T17:58:26+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:58:36+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:58:47+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:58:57+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:07+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:49+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T17:59:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:00:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:00:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:00:30+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:00:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:00:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:00+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:11+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:41+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:01:52+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:02:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+=== 2026-11-30T18:02:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+=== 2026-11-30T18:02:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:02:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:02:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:02:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:03:54+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:04:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:04:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:04:25+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:04:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:04:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:05:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:06:55+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:25+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:37+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:47+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:07:57+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:08+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:49+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:08:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:09:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:09:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:09:29+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:09:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:09:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:00+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:10+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:41+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:10:51+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:32+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:11:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:13+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:12:54+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:25+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:35+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:46+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:13:56+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:06+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:16+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:26+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:37+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:47+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:14:57+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:07+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:48+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:15:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:16:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:16:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:16:29+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:16:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:16:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:00+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:11+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:42+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:17:52+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:18:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:19:55+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:25+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:35+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:46+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:20:56+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:06+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:16+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:27+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:37+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:47+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:21:57+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:08+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:49+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:22:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:23:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:23:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:23:30+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:23:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:23:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:00+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:10+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:41+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:24:52+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:25:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:26:55+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:26+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:36+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:46+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:27:56+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:07+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:17+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:27+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:37+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:48+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:28:58+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:08+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:39+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:49+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:29:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:30:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:30:20+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:30:30+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:30:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:30:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:01+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:11+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:41+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:31:52+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:12+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:22+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:32:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:03+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:34+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:44+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:33:55+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:05+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:15+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:25+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:35+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:46+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:34:56+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:35:06+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:35:16+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=74 23006a004a01009e06
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:35:27+11:00
+
+=== 2026-11-30T18:35:45+11:00
+
+=== 2026-11-30T18:36:03+11:00
+
+=== 2026-11-30T18:36:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+=== 2026-11-30T18:36:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:36:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:36:54+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:04+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:35+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:45+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:37:55+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:06+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:16+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:26+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:36+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:46+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:38:57+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:07+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:18+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:28+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:38+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:48+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:39:59+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:40:09+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:40:19+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:40:29+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:40:40+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:40:50+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:00+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:10+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:21+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:31+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:42+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+=== 2026-11-30T18:41:52+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+=== 2026-11-30T18:42:02+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:42:13+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:42:23+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:42:33+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:42:43+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:42:53+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:43:04+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:43:14+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853
+=== 2026-11-30T18:43:24+11:00
+[wifi] joining 'Donnie Boon'
+[ota] authenticated push OTA enabled (ArduinoOTA :3232)
+[wifi] connected; status at http://192.168.1.222/
+[meter] found 'ASSIOMA17039L' e6:20:90:8c:f3:fe
+[meter] cps flags=0x0023 cadence=yes balanceHalfPct=100 2300000064d903e6a4
+[srv] connect from e4:aa:5a:d6:0e:d4
+[prop fe02] write bfda1853

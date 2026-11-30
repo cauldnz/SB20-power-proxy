@@ -316,6 +316,18 @@ don't re-learn each one on the rider's time. Citations are in *(parens)*.
   pcaps down to ATT/GATT; `analysis/pcap_sqlite.py` shells out to it → SQLite (and `fit_sqlite.py` does the
   Garmin FITs → the same index, so a reconcile is a JOIN). A pure-Python Nordic-BLE parser is a tar-pit — a
   subagent stalled on it before tshark made it a non-problem. *(Session 6; `decisions.md` 2026-06-21.)*
+  **Pre-stage tshark on whichever PC runs the ride.** The 2026-11-30 Linux PC had none, an install mid-session
+  was refused, and hand-parsing produced a connection "finding" with impossible timing (873 events in 0.1 s)
+  that had to be downgraded to an unverified lead.
+- **`sniff_ble.py` on Linux, and its hidden 60-minute cap.** It runs on Linux unchanged: the dongle is
+  `/dev/ttyACM*` (the user needs `dialout`) and the extcap is the makerdiary checkout via `--extcap-dir
+  ~/repos/nrf52840-mdk-usb-dongle/tools/ble_sniffer/extcap`. Its default lookup is Windows-only. **`--duration`
+  is silently clamped to `--max-duration` (default 3600 s)**: a ride-long sniff must pass both, and the first
+  progress line (`…NNNNs left`) must be checked against the request. Also, a pcap's record timestamps are
+  host-receive time and arrive in bursts, so packet timing comes from tshark's Nordic header fields, not the
+  pcap clock. *(Ride 2026-11-30: caught the 3600 s cap one minute in, before the bike was on.)*
+- **Know whether the board is powered from the bike.** If it is, "power-cycle the bike" also reboots the board,
+  which adds a variable to any pairing experiment. Say so in the plan. *(Ride 2026-11-30, E2.)*
 
 ### Flashing & OTA (the recurring time-sink)
 

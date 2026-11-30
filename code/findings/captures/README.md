@@ -129,6 +129,21 @@ capture; produce a new analysis). Conclusions drawn from these live in
 
 > The head unit's 44-minute soak from the same ride is a soak, so per the rule at the bottom of this file it lives in `../perf/ride-soak-cyd-20260927.jsonl.gz`: 2644 samples, 2521 ok, **123 dropouts recorded as rows** (WiFi −78 dBm at the bike), **0 reboots**, heap 110 KB → flat 84.6 KB after settling. Answers "does a head unit survive a session" for the **WiFi/LVGL path only** — BLE was off by design.
 
+## Ride 2026-11-30 — why the SB20 needs the real right crank (`sessions/ride-20261130-right-crank-dependency.md`)
+
+Linux bike PC; board = the Guition (`Stages 62145`, BLE `28:84:85:49:4d:21`); app pairing `62145 : 4963`.
+Times AEDT. Sniffer pcaps are `LINKTYPE_NORDIC_BLE`; parse with tshark (`pcap_sqlite.py`).
+
+| File | Source | What it is |
+|---|---|---|
+| `SNIFF-rightcrank-20261130.pcap` | nRF sniffer, following **our board** `28:84:85:49:4d:21` | The whole session, 17:59:11–18:43:33 (47,482 records). Catches both **SB20 → board `CONNECT_IND`s** (18:02:08 and, after E2, 18:41:52), the board → Assioma connects, and the SB20 sending the board about 130–200 `SCAN_REQ` a minute **without connecting** while the right crank was asleep or out (17:59–18:02, 18:36–18:41). Only packets involving the board's address are kept, so the bike's probes of the right crank are not here. |
+| `ride-20261130-rightcrank/status.jsonl` | board `/status`, 10 s poll (PC clock prefix) | 261 polls 17:58:26–18:43:24; 4 `ERR` rows = the board rebooting with the bike in E2. In = out on every workout poll. |
+| `ride-20261130-rightcrank/log.txt` | board `/log`, 10 s poll (`=== <time>` blocks) | Raw ring-buffer dumps, duplicates kept (never edited). `[srv] connect from e4:aa:5a:d6:0e:d4`, `[prop fe02] write bfda1853`; no `[srv] disconnect` all session. |
+| `ride-20261130-rightcrank/app-*.png` | Stages app screenshots | Paired (18:02), E1 riding with the right battery out (18:33), E2 `Searching…` + its ⓘ text (18:37–38), E3 Power meters screen (18:40), E4 reconnected (18:42), R restore (18:43). |
+| `G-crank4963R-ble-adv-20261130.jsonl` | `06_capture_ble.py --adv-only` | E4: the right crank **`Stages 4963` at `E3:25:39:38:92:71`**, services `0x1818` + `d445fe01…`, no manufacturer data. Also the real left `Stages 62144` (`E8:CF:D8:D9:3A:20`) and a second bike `Stages Bike 0061`. |
+| `SNIFF-crank4963R-adv-20261130.pcap` | nRF sniffer, following the right crank, 20 s at 18:45 | The right crank's **raw** `ADV_IND` (`020106 03031818 0c09"Stages 4963"`) and `SCAN_RSP` (`1107` + the 128-bit `d445fe01…`); the SB20 `SCAN_REQ`s it 4× while connected to our board. ⚠️ Also 1,232 packets on data access address `3de5b592` with `0x2F` CPS notifications whose hand-parsed timing is impossible — **unverified, run tshark before using**. |
+| `SNIFF-crank4963R-recon-20261130.pcap` | nRF sniffer, following the right crank, from about 18:49:55 | Meant to wrap the GATT recon below (bike off), but **adverts only** (3,408 records): it caught **no** `CONNECT_IND` and no data although the laptop did connect at 18:50:21. Kept as the right crank's advert timeline before and after the connect. |
+| `G-crank4963R-ble-recon-20261130.jsonl` | `06_capture_ble.py --address E3:25:39:38:92:71` (read-only) | The right crank's full GATT surface — **identical to the left crank's** (`G-crankL-ble-recon-20260617.jsonl`): SPM2, FW 1.8.2, CP Feature `0b030800`, location `00`, `d445fe01` service. Serial `20421194`, battery 68 %. 107 × `0x2F` CPS frames at 0 W. |
 
 ## Perf soaks
 

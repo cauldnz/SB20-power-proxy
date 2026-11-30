@@ -5667,3 +5667,39 @@ so by then it had gone to sleep, and that may also be why the attempts stopped. 
 host tests only. The pedal had stayed awake through more than five hours of repeated connects and went quiet
 within minutes of them stopping, which suggests the connects were keeping it awake. One observation, not
 established. With nothing to connect to, that boot ran at 165 loops a second with no stalls of 200 ms or more.
+
+## 2026-11-30 — The SB20 needs the right crank only while it connects; the fix is a second advert, not a second crank
+
+Capture ride on the Guition (`Stages 62145`, BLE `28:84:85:49:4d:21`, `0.1.1` `372977cbb`), app pairing
+`62145 : 4963`, nRF sniffer following the board for the whole session
+([`ride-20261130-right-crank-dependency.md`](../../sessions/ride-20261130-right-crank-dependency.md)).
+Refines the 2026-06-26 "both ids findable" rule with when, how and over which radio.
+
+- **Connect-time only.** With the right battery pulled mid-ride (18:32–18:34), the link held, no
+  `[srv] disconnect`, power flowed. n = 1, 2 minutes.
+- **The bike waits for the right crank before connecting to the left.** Twice the SB20 sent our board
+  about 130–200 `SCAN_REQ` a minute and did not connect: 17:59–18:02 before the rider pedalled, and for 5.5
+  minutes after a power cycle with the right battery out. Both times it connected within seconds of the right
+  crank waking (18:02:08, 18:41:52). A known right id that is offline fails exactly like an unknown one. The
+  E2 run also rebooted the board, which is powered from the bike, but the board was back on air and being
+  scanned, so that does not explain the refusal.
+- **Active BLE scanning, and it continues after connecting.** The bike scan-requests both cranks over BLE
+  (with the app's "Pair with Bluetooth" on), and sent the right crank 4 `SCAN_REQ`s in 20 s while it was
+  already connected to our board.
+- **No app-side way round it.** The Power meters screen has only the id pair, crank length and the
+  Bluetooth toggle.
+- **The right crank's advert, raw:** random static address; `ADV_IND` `02 01 06 · 03 03 18 18 · 0c 09
+  "Stages 4963"`; `SCAN_RSP` `11 07` + `d445fe01-d139-9a5d-6707-1cc6a58b6303`. Its GATT surface is identical
+  to the left crank's (SPM2, FW 1.8.2, CP Feature `0b030800`), serial `20421194`.
+- **Owner decision:** L/R balance keeps coming from the Assioma via the left crank's balance field. A spoofed
+  right crank is findable only and carries no power.
+
+**Decision (medium confidence):** the fix is an **advert-only second identity**: the board also advertises
+`Stages <R id>` with that exact `ADV_IND` and a matching `SCAN_RSP`, kept on for the whole ride because the
+bike keeps probing it. Before any firmware, prove it from the PC: advertise the bytes with BlueZ, right
+battery out, and see if the bike pairs.
+
+**Not established.** Whether the bike ever *connects* to the right crank. A 20 s sniff of the right crank
+held 1,232 packets on one data access address with `0x2F` CPS notifications, but its hand-parsed timing is
+impossible, so it is unverified until tshark reads it. The heap step on the Guition (58 → 34 KB at about
+18:05, then flat) has no attributed cause.
