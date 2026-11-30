@@ -328,6 +328,10 @@ don't re-learn each one on the rider's time. Citations are in *(parens)*.
   pcap clock. *(Ride 2026-11-30: caught the 3600 s cap one minute in, before the bike was on.)*
 - **Know whether the board is powered from the bike.** If it is, "power-cycle the bike" also reboots the board,
   which adds a variable to any pairing experiment. Say so in the plan. *(Ride 2026-11-30, E2.)*
+- **Read reference docs from `origin/main`, not the checked-out branch.** A session usually starts on some
+  older branch. `git show origin/main:BOARDS.md` (or switch first) before judging which board, address or
+  hostname to use. *(Ride 2026-11-30: pre-flight read a stale `BOARDS.md`, concluded the Guition was
+  undocumented, and spent minutes on which board while `main` already listed it.)*
 
 ### Flashing & OTA (the recurring time-sink)
 
