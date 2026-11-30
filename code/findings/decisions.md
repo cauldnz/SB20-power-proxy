@@ -5703,3 +5703,24 @@ battery out, and see if the bike pairs.
 held 1,232 packets on one data access address with `0x2F` CPS notifications, but its hand-parsed timing is
 impossible, so it is unverified until tshark reads it. The heap step on the Guition (58 → 34 KB at about
 18:05, then flat) has no attributed cause.
+
+## 2026-11-30 (later) — A competing hypothesis: the right crank may stand in alone
+
+After the entry above was written, the owner found a Stages owners' group reply (Craig Statchuk,
+2024-10-02) for a rider whose left crank had failed: take the left battery out "allowing the right crank to
+take over"; the SB20 "should automatically connect to the right crank and double its readings".
+
+This conflicts with the symmetric rule. A real right crank offline blocked the connection tonight (E2),
+and a left id that never existed blocked it in session 9. But **the reply's exact case has never been
+measured here: the real left crank, configured, with its battery out.** Three readings fit everything:
+(H1) the rule is symmetric and the reply is wrong or describes older bike firmware ("should" suggests
+it is not first-hand); (H2) the bike treats the right crank as a fallback, so a missing left is tolerated
+and a missing right is not; (H3) a missing *never-seen* id differs from a missing *known* one for the
+left side only.
+
+**This lowers the confidence in "advert-only second identity" from medium to provisional.** If H2 holds,
+the board might pose as the crank the bike falls back to and need no second identity. The cheapest
+discriminating test needs no board or firmware: app set to the real pair `62144 : 4963`, left battery out,
+power-cycle, pedal. Planned as gate G1b of
+[`session-15-right-crank-fallback-and-fake-advert.md`](../../sessions/session-15-right-crank-fallback-and-fake-advert.md),
+ahead of the PC fake-advert test (G2).

@@ -287,8 +287,10 @@ powers up).
   - There is no `tshark` on the Linux PC. I tried to install it mid-session (`sudo apt install`) and the
     permission was refused. That led to hand-parsing the pcaps: fine for advert bytes, wrong for connection
     timing (the bonus lead).
-  - The plan assumed `sb20proxy.local` (the C3's hostname). The Guition is `sb20proxy-guition.local`, and
-    `BOARDS.md` has no row for it as a ride board.
+  - The plan assumed `sb20proxy.local` (the C3's hostname). The Guition is `sb20proxy-guition.local`.
+    `BOARDS.md` on `main` did list the Guition, its hostname and its IP. The agent read a stale branch's copy
+    during pre-flight, which is one reason picking the board took several minutes. Corrected in the
+    follow-up PR.
   - The board is powered from the bike, so E2's power cycle also rebooted the board. One more variable in E2.
   - Pre-flight spent several minutes on *which board*, because the docs disagreed with the owner's
     practice: the decisions log records the C3 as the ride board, while the owner has ridden the Guition
@@ -304,7 +306,9 @@ powers up).
   1. `sniff_ble.py`: fail or warn loudly when `--duration` > `--max-duration`, and look for the extcap in
      the makerdiary checkout and the Linux extcap paths by default.
   2. Pre-stage `tshark` on the Linux bike PC. This needs the owner's OK to install.
-  3. Add the Guition (ride board, `sb20proxy-guition.local`, BLE address = base + 1) to `BOARDS.md`.
+  3. In `BOARDS.md`, mark the Guition as the ride board, record its BLE address (base + 1) and that it is
+     powered from the bike, and fix its setup SSID to `Setup-4D20`. Pre-flight reads docs from
+     `origin/main`, not from whatever branch is checked out.
   4. Session plans name the board's hostname and note whether the board is powered from the bike.
   5. Folded into `PLAYBOOK.md`: a long sniff needs `--max-duration`, and `sniff_ble.py` works on Linux
      with `--extcap-dir`.
