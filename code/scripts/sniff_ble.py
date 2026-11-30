@@ -47,7 +47,12 @@ import time
 
 # the pure address helpers live in the package (host-tested); the SnifferAPI I/O is here
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
-from sb20proxy.ble.sniffer import address_matches, format_mac  # noqa: E402
+from sb20proxy.ble.sniffer import (  # noqa: E402
+    address_matches,
+    check_duration,
+    extcap_candidates,
+    format_mac,
+)
 
 SNIFFER_PID = 0x522A  # USB PID of the nRF52840 running the sniffer app
 NORDIC_VID = 0x1915
@@ -55,14 +60,12 @@ NORDIC_VID = 0x1915
 
 def add_snifferapi_to_path(extcap_dir: str | None) -> str:
     """Find the staged ``SnifferAPI`` and put its parent on ``sys.path``. Exit if absent."""
-    candidates: list[str] = []
-    if extcap_dir:
-        candidates.append(extcap_dir)
-    appdata = os.environ.get("APPDATA")
-    if appdata:
-        candidates.append(os.path.join(appdata, "Wireshark", "extcap"))
-    candidates.append(os.path.join(os.environ.get("ProgramFiles", r"C:\Program Files"),
-                                   "Wireshark", "extcap"))
+    candidates = extcap_candidates(
+        extcap_dir,
+        os.environ.get("APPDATA"),
+        os.environ.get("ProgramFiles", r"C:\Program Files" if os.name == "nt" else None),
+        os.path.expanduser("~"),
+    )
     for cand in candidates:
         if cand and os.path.isdir(os.path.join(cand, "SnifferAPI")):
             sys.path.insert(0, cand)
@@ -95,17 +98,22 @@ def main() -> int:
     ap.add_argument("--duration", type=float, default=300.0,
                     help="seconds to capture (default 300)")
     ap.add_argument("--port", help="dongle COM port (default: auto-detect PID 522A)")
-    ap.add_argument("--extcap-dir", help="dir containing SnifferAPI (default: Wireshark extcap)")
+    ap.add_argument("--extcap-dir", help="dir containing SnifferAPI (default: Wireshark's extcap "
+                    "dirs on Windows/Linux, then the makerdiary checkout under ~/repos or C:\\repos)")
     ap.add_argument("--follow-timeout", type=float, default=60.0,
                     help="seconds to wait for the target to appear before giving up the "
                     "follow and just logging adverts (default 60)")
     ap.add_argument("--scan-only", action="store_true",
                     help="list the sniffer port + advertisers seen, then exit (no .pcap)")
     ap.add_argument("--max-duration", type=float, default=3600.0,
-                    help="hard ceiling on --duration, anti-hang (default 3600)")
+                    help="hard ceiling on --duration, anti-hang (default 3600); a longer "
+                    "--duration is refused, not clamped")
     args = ap.parse_args()
 
-    duration = min(args.duration, args.max_duration)
+    try:
+        duration = check_duration(args.duration, args.max_duration)
+    except ValueError as exc:
+        ap.error(str(exc))
     if not args.scan_only and not args.output:
         ap.error("--output is required unless --scan-only")
 

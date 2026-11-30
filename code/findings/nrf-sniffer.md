@@ -24,7 +24,9 @@ just these four steps — the rest of this doc is the *why* + the one-time flash
    python code/scripts/sniff_ble.py --device <MAC-from-step-2> --duration 420 \
        --output code/findings/captures/SNIFF-sb20-app-$(date +%Y%m%d-%H%M).pcap
    ```
-   (`--duration` secs; auto-detects the COM port. It's time-bounded + shuts the dongle down cleanly.)
+   (`--duration` secs; auto-detects the COM port. It's time-bounded + shuts the dongle down cleanly.
+   **Over 60 minutes, also pass `--max-duration`:** a `--duration` above it (default 3600) is refused.
+   Until 2026-11-30 it was silently clamped, which nearly cut a ride-long sniff off mid-ride.)
 
    **⚠️ Follow the RIGHT device — and verify it live.** The SB20 presents **several BLE personalities**
    (the bike's FTMS at `E4:AA:5A:D6:0E:D4`, crank addresses "Stages 62144", an **"SB20 Bridge"**), and a
@@ -116,8 +118,12 @@ python code/scripts/sniff_ble.py --device <SB20_ADV> --duration 420 \
     --output code/findings/captures/SNIFF-sb20-app-$(date +%Y%m%d-%H%M).pcap
 ```
 
-It needs `pyserial` and the staged `SnifferAPI` (found automatically in `%APPDATA%\Wireshark\extcap`, or pass
-`--extcap-dir <makerdiary>\tools\ble_sniffer\extcap`). The pure address helpers are host-tested in
+It needs `pyserial` and the staged `SnifferAPI`. It searches `--extcap-dir`, then Wireshark's extcap dirs
+(`%APPDATA%`/`Program Files` on Windows, `~/.config/wireshark/extcap` and `/usr/lib/…/wireshark/extcap` on
+Linux), then the makerdiary checkout at `~/repos/nrf52840-mdk-usb-dongle/tools/ble_sniffer/extcap` or
+`C:\repos\…`. **Linux works as-is** (proven 2026-11-30 on the bike PC): the dongle is `/dev/ttyACM*`,
+and the user needs the `dialout` group. No Wireshark install is needed to capture; tshark is still
+needed to *read* the pcaps. The pure address helpers are host-tested in
 `code/tests/test_sniffer.py` (`sb20proxy.ble.sniffer`); the serial I/O is the hardware seam in the script.
 The `.pcap` opens straight in Wireshark for analysis. Used by **session 6**.
 
